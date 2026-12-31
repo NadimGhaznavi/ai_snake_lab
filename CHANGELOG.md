@@ -15,6 +15,16 @@ The the project's [CHANGELOG](https://snakelab.osoyalce.com/CHANGELOG.html) for 
 
 ---
 
+## [Unreleased]
+
+### Summary
+
+The sidebar now names Bear & Moose so readers know where the link leads.
+
+### Changed
+
+- Rename the sidebar link from “My Website” to “Bear & Moose” and keep its destination unchanged.
+
 ## [0.12.0] - 2025-10-31
 
 ### Fixed
